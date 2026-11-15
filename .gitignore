@@ -1,0 +1,17 @@
+.venv/
+__pycache__/
+.pytest_cache/
+.ipynb_checkpoints/
+*.pyc
+.env
+*.env
+*.log
+# Keep official UNSW data and potentially sensitive captures OUT of Git
+data/raw/*
+!data/raw/.gitkeep
+# Keep regenerated outputs out of source history
+evidence/outputs/*
+!evidence/outputs/.gitkeep
+# Keep real screenshots separate from source code
+evidence/screenshots/*
+!evidence/screenshots/PLACE_SCREENSHOTS_HERE.txt

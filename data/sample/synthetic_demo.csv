@@ -1,0 +1,13 @@
+id,dur,proto,service,sbytes,dbytes,label,attack_cat
+1,0.1,tcp,http,423,987,0,Normal
+2,0.2,udp,dns,130,220,0,Normal
+3,0.04,tcp,-,8765,33,1,DoS
+4,0.12,tcp,http,593,340,0,Normal
+5,0.6,tcp,ftp,456,22,1,Exploits
+6,0.9,tcp,-,201,12,1,Reconnaissance
+7,0.15,udp,dns,72,105,0,Normal
+8,0.02,tcp,http,2532,90,1,Generic
+9,0.3,tcp,-,955,34,1,DoS
+10,0.2,udp,-,313,434,0,Normal
+11,0.85,tcp,smtp,1412,8,1,Exploits
+12,0.6,tcp,-,800,12,1,Reconnaissance
